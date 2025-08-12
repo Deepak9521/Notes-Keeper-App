@@ -1,0 +1,87 @@
+/* Note form page styles */
+.note-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+.note-form-card {
+  background: #e8f5e9;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(76, 175, 80, 0.08), 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.note-form-card h2 {
+  color: #1f2937;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.note-form textarea {
+  resize: vertical;
+  min-height: 200px;
+  font-family: inherit;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+.note-form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .note-form-container {
+    padding: 15px;
+  }
+
+  .note-form-card {
+    padding: 20px;
+  }
+
+  .note-form-card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .note-form-card {
+    padding: 15px;
+  }
+
+  .note-form textarea {
+    min-height: 150px;
+  }
+}
